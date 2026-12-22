@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <script>
+    window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20261021-05-123c82d","C":{"Abril Fatface":"YACgEZbkUVE,0","Albert Sans":"YAHO2HRfeh4,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo Black":"YACgEZulLoA,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Baloo 2":"YAHO2IcQUcM,0","Barlow Condensed":"YAFdJljEuFc,0","Barlow":"YAFdJsyuOPM,1","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Cairo":"YAFdtXpDzlQ,0","Canva Sans":"YAFdJjTk5UU,1","Caveat":"YALBs2ploWQ,0","Cinzel":"YACgEeV8bIQ,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Figtree":"YAHO2b-mV7A,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAFdJpU7Kkk,0","Fredoka":"YACgEZml080,0","Georgia":"YAGzXkO0pEM,0","Hanken Grotesk":"YAHO2VB9G0I,0","Helvetica":"YAFcf7zkXN0,0","IBM Plex Mono":"YAFdJkmvhGI,0","IBM Plex Sans":"YAFdJgT0SHI,0","Impact":"YAFcfnjI7Vk,0","Instrument Sans":"YAHO2bKyaSQ,0","Instrument Serif":"YAHFeOnZNEk,0","Inter":"YAFdJvSyp_k,3","Italiana":"YAHO2Toik_w,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Josefin Sans":"YAFdJjvw9Ps,0","Karla":"YAHO2V2NSXM,0","Lato":"YAFdJuFCnaw,0","Libre Baskerville":"YACgEUFdPdA,0","Libre Caslon Display":"YAHO2XhLmt0,0","Lobster":"YAD8SnSjSFI,0","Lora":"YACgEXvxf8Q,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YAFdtQi73Xs,0","Noto Sans JP":"YAFdJiHXlcI,0","Noto Sans KR":"YAGsojZj-RQ,0","Nunito Sans":"YAFdtQJYB9w,1","Nunito":"YAFdJoNRMmU,1","Oleo Script":"YACgEQQ14jI,0","Open Sans":"YAFdJt8dAY0,1","Oswald":"YACgEQY10lw,0","Outfit":"YAHO2nVlg14,0","Pacifico":"YADLjORQ1u4,0","Playfair Display":"YAFdJhem5V8,1","Plus Jakarta Sans":"YAHO2gdhi18,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Public Sans":"YAFdJj8NdaU,1","Quicksand":"YAFdJpYtCxE,1","Raleway":"YAFdJhmxbVQ,1","Roboto Slab":"YAFdJswIKAg,0","Rockwell":"YAFcfyVZnN0,0","Rye":"YACgEdQP21k,0","STIX Two Text":"YAHO2joycuk,0","Sarabun":"YAFdJssSnME,0","Schibsted Grotesk":"YAHO2sWydRk,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Space Grotesk":"YAHO2sjPCSM,0","Space Mono":"YADW1-vpsoc,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","Ubuntu":"YACgERDU--Q,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0"}}');
+  </script>
+  <script src="/_sdk/05db820ba1544614.telemetry_sdk.js" integrity="sha512-a7JzkQDDcioSXpM61nxTfeRW7PcxWQy5+BrhyeTFmQFsXJ+Gncm0y50u7fTA7qOPegFnRgqCfa0mGUOK1yjDWQ=="></script>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1">  
+  <title>Kuis Aljabar Linier: SPL & Vektor</title>  
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">  
+  <style>
+    :root {--navy: #12345b; --blue: #1764ac; --pale: #eef7ff; --line: #d9e8f5}
+    * {box-sizing: border-box}
+    body {font-family: Prompt, sans-serif; color: var(--navy); background: #eef7ff}
+    .app-shell {min-height: calc(100 * min(var(--vh, 1vh), 1vh)); display: flex; flex-direction: column; width: 100%; position: relative; isolation: isolate; background: linear-gradient(rgba(238,247,255,.91), rgba(238,247,255,.94)), url("https://images.pexels.com/photos/834892/pexels-photo-834892.jpeg?auto=compress&cs=tinysrgb&w=1920") center/cover fixed}
+    .app-shell:before {content: ""; position: absolute; inset: 0; z-index: -1; opacity: .16; background-image: linear-gradient(rgba(23,100,172,.35) 1px, transparent 1px), linear-gradient(90deg, rgba(23,100,172,.35) 1px, transparent 1px); background-size: 32px 32px; pointer-events: none}
+    .app-shell > * {position: relative; z-index: 1}
+    .surface {background: white; border: 1px solid var(--line); box-shadow: 0 18px 55px rgba(19,64,110,.09)}
+    .action {transition: transform .2s, background-color .2s, box-shadow .2s}
+    .action:hover:not(:disabled) {transform: translateY(-2px); box-shadow: 0 8px 20px rgba(18,67,119,.17)}
+    .action:disabled {cursor: default}
+    :focus-visible {outline: 3px solid #ec9a19!important; outline-offset: 3px}
+    .answer {border: 2px solid #d8e8f7; background: #fff; text-align: left; transition: border-color .18s, background-color .18s, transform .18s, color .18s}
+    .answer:hover:not(:disabled), .answer:focus-visible {border-color: #1764ac; background: #eff7ff; transform: translateY(-2px)}
+    .answer.selected {border-color: #1764ac; background: #e4f2ff; color: #12345b; box-shadow: 0 4px 12px rgba(23,100,172,.15)}
+    .answer:disabled {opacity: 1}
+    .timer-warning {background: #fff0ce!important; color: #854d0e!important}
+    .timer-urgent {background: #fee2e2!important; color: #991b1b!important}
+    .confetti-piece {position: fixed; z-index: 30; pointer-events: none; width: 8px; height: 13px; animation: fall .9s ease-out forwards}
+    @keyframes fall {to {transform: translate(var(--dx), 130px) rotate(540deg); opacity: 0}}
+    @media(prefers-reduced-motion: reduce) {*, *:before, *:after {animation-duration: .01ms!important; transition-duration: .01ms!important; scroll-behavior: auto!important}}
+  </style>  
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>  
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>  
+</head> 
+<body data-template-id="__page-root" class="w-full" style="background: rgb(238, 247, 255);">  
+  <div class="app-shell">   
+    <header class="w-full px-4 pt-7 sm:pt-10">    
+      <div class="max-w-4xl mx-auto flex items-center gap-3">     
+        <span class="w-10 h-10 rounded-xl bg-[#1764ac] text-white grid place-items-center font-bold" aria-hidden="true">AL</span> 
+        <span data-template-id="header-brand" class="canva-text font-semibold tracking-wide" style="color: rgb(18, 52, 91); font-weight: 600; font-style: normal; font-size: 16px;">KUIS ALJABAR LINIER</span>    
+      </div>   
+    </header>   
+    <main class="flex-1 w-full px-4 py-7 sm:py-10">    
+      <div class="max-w-4xl mx-auto">     
+        
+        <!-- LOGIN SCREEN -->
+        <section id="login-screen" aria-labelledby="page-title" class="surface rounded-[28px] p-6 sm:p-10">      
+          <div class="text-center">        
+            <img data-template-id="opening-logo" class="canva-image block w-full max-w-[500px] h-auto max-h-48 object-contain mx-auto mb-7" loading="lazy" src="https://iili.io/nemhXmQ.jpg" alt="Logo pembuka Kuis Aljabar Linier"> 
+            <span data-template-id="opening-eyebrow" class="canva-tag inline-block px-4 py-2 rounded-full bg-[#e4f2ff] text-[#13558f] font-semibold mb-4" style="background: rgb(228, 242, 255); color: rgb(19, 85, 143); font-weight: 600; font-style: normal; font-size: 16px;">GAME EDUKASI • 50 SOAL</span>        
+            <h1 id="page-title" data-template-id="page-title" class="canva-text font-bold leading-tight mb-3" style="color: rgb(18, 52, 91); font-weight: 700; font-style: normal; font-size: 32px;">Aljabar Linier:<br>SPL & Vektor</h1>        
+            <p data-template-id="opening-description" class="canva-text text-[#496580] max-w-xl mx-auto leading-relaxed" style="color: rgb(73, 101, 128); font-weight: 400; font-style: normal; font-size: 16px;">Uji pemahamanmu tentang Sistem Persamaan Linier (SPL), Operasi Baris Elementer, Matriks RREF, hingga Operasi & Proyeksi Vektor di ruang R2 dan R3!</p>      
+          </div>      
+          <form id="identity-form" class="max-w-lg mx-auto mt-9 space-y-5" novalidate="">        
+            <div>        
+              <label data-template-id="name-label" for="participant-name" class="canva-text block font-semibold mb-2" style="color: rgb(18, 52, 91); font-weight: 600; font-style: normal; font-size: 16px;">Nama lengkap</label> 
+              <input id="participant-name" name="name" autocomplete="name" maxlength="80" required="" class="w-full rounded-xl border border-[#b9d3e9] bg-white px-4 py-3 text-[#12345b] focus:border-[#1764ac]" placeholder="Masukkan nama lengkap">        
+            </div>        
+            <div>        
+              <label data-template-id="nim-label" for="participant-nim" class="canva-text block font-semibold mb-2" style="color: rgb(18, 52, 91); font-weight: 600; font-style: normal; font-size: 16px;">NIM</label> 
+              <input id="participant-nim" name="nim" inputmode="numeric" autocomplete="off" maxlength="24" required="" class="w-full rounded-xl border border-[#b9d3e9] bg-white px-4 py-3 text-[#12345b] focus:border-[#1764ac]" placeholder="Masukkan NIM">        
+            </div>        
+            <div>        
+              <label data-template-id="class-label" for="participant-class" class="canva-text block font-semibold mb-2" style="color: rgb(18, 52, 91); font-weight: 600; font-style: normal; font-size: 16px;">Kelas</label> 
+              <select id="participant-class" name="class" required="" class="w-full rounded-xl border border-[#b9d3e9] bg-white px-4 py-3 text-[#12345b] focus:border-[#1764ac]"> 
+                <option value="">Pilih kelas</option>
+                <option value="Kelas A">Kelas A</option>
+                <option value="Kelas B">Kelas B</option> 
+              </select>        
+            </div>        
+            <p id="form-error" class="hidden rounded-xl bg-red-50 px-4 py-3 text-[#991b1b]" role="alert">Lengkapi nama, NIM berupa angka, dan pilih kelas terlebih dahulu.</p>
+            <button data-template-id="start-button" type="submit" class="canva-button action w-full rounded-xl bg-[#1764ac] px-5 py-4 font-semibold text-white" style="background: rgb(23, 100, 172); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Mulai Kuis →</button>      
+          </form>     
+        </section>     
+        
+        <!-- INSTRUCTIONS SCREEN -->
+        <section id="instructions-screen" aria-labelledby="instructions-title" class="surface rounded-[28px] p-6 sm:p-10 hidden">      
+          <span data-template-id="instructions-eyebrow" class="canva-tag inline-block rounded-full bg-[#e4f2ff] px-4 py-2 text-[#13558f] font-semibold mb-4" style="background: rgb(228, 242, 255); color: rgb(19, 85, 143); font-weight: 600; font-style: normal; font-size: 16px;">SEBELUM MULAI</span>      
+          <h2 id="instructions-title" data-template-id="instructions-title" class="canva-text font-bold mb-3" style="color: rgb(18, 52, 91); font-weight: 700; font-style: normal; font-size: 24px;">Petunjuk permainan</h2>      
+          <p id="instructions-participant" class="font-semibold text-[#1764ac] mb-6" aria-live="polite"></p>      
+          <div class="grid sm:grid-cols-2 gap-3 mb-8">        
+            <p data-template-id="instruction-one" class="canva-card rounded-2xl bg-[#f0f7fe] p-5" style="background: rgb(240, 247, 254); color: rgb(18, 52, 91); font-weight: 400; font-style: normal; font-size: 16px;">01 · Terdiri dari 50 soal: teori pilihan ganda, isian rumpang, dan perhitungan SPL & Vektor.</p>        
+            <p data-template-id="instruction-two" class="canva-card rounded-2xl bg-[#f0f7fe] p-5" style="background: rgb(240, 247, 254); color: rgb(18, 52, 91); font-weight: 400; font-style: normal; font-size: 16px;">02 · Waktu per soal: 45 detik (Teori), 60 detik (Rumpang), dan 120 detik (Perhitungan).</p>        
+            <p data-template-id="instruction-three" class="canva-card rounded-2xl bg-[#f0f7fe] p-5" style="background: rgb(240, 247, 254); color: rgb(18, 52, 91); font-weight: 400; font-style: normal; font-size: 16px;">03 · Siapkan kertas buram untuk menghitung titik potong SPL, norma, dot product, dan proyeksi vektor.</p>        
+            <p data-template-id="instruction-four" class="canva-card rounded-2xl bg-[#f0f7fe] p-5" style="background: rgb(240, 247, 254); color: rgb(18, 52, 91); font-weight: 400; font-style: normal; font-size: 16px;">04 · Evaluasi jawaban (benar/salah) dan skor akhir akan ditampilkan setelah semua soal selesai.</p>      
+          </div>
+          <button data-template-id="play-button" id="play-button" type="button" class="canva-button action w-full sm:w-auto rounded-xl bg-[#1764ac] px-8 py-4 font-semibold text-white" style="background: rgb(23, 100, 172); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Saya Siap, Mulai Bermain →</button>     
+        </section>     
+        
+        <!-- QUIZ SCREEN -->
+        <section id="quiz-screen" aria-labelledby="question-heading" class="hidden">      
+          <div class="surface rounded-[28px] p-5 sm:p-8">        
+            <div class="flex flex-wrap justify-between gap-4 items-center border-b border-[#d9e8f5] pb-5">        
+              <div>          
+                <p data-template-id="quiz-participant-label" class="canva-text text-[#526d87]" style="color: rgb(82, 109, 135); font-weight: 400; font-style: normal; font-size: 16px;">PESERTA</p>          
+                <p id="quiz-participant" class="font-semibold break-words"></p>        
+              </div>        
+              <div class="flex gap-2 flex-wrap">          
+                <div class="rounded-xl bg-[#eaf4ff] px-4 py-2">
+                  <span data-template-id="score-label" class="canva-text text-[#496580]" style="color: rgb(73, 101, 128); font-weight: 400; font-style: normal; font-size: 16px;">Terjawab</span> 
+                  <strong id="answered-value" aria-live="polite">0</strong>          
+                </div>          
+                <div id="timer-box" class="rounded-xl bg-[#eaf4ff] px-4 py-2 font-semibold" role="timer" aria-label="Sisa waktu">
+                  <span aria-hidden="true">⏱ </span>
+                  <span id="time-value">45</span>
+                  <span data-template-id="seconds-label" class="canva-text" style="color: rgb(18, 52, 91); font-weight: 400; font-style: normal; font-size: 16px;"> dtk</span>          
+                </div>        
+              </div>        
+            </div>        
+            <div class="mt-6 flex flex-wrap justify-between items-center gap-2">        
+              <span id="question-progress" class="font-semibold text-[#1764ac]">Soal 1 dari 50</span> 
+              <span id="difficulty-badge" class="rounded-full bg-[#e4f2ff] px-4 py-2 font-semibold text-[#13558f]">Teori · 10 poin</span>        
+            </div>        
+            <div id="progress-track" class="mt-4 h-3 overflow-hidden rounded-full bg-[#dcecf9]" role="progressbar" aria-label="Progres kuis" aria-valuemin="0" aria-valuemax="50" aria-valuenow="1">        
+              <div id="progress-fill" class="h-full rounded-full bg-[#1764ac] transition-all duration-300" style="width:2%"></div>        
+            </div>        
+            
+            <!-- GAMBAR SOAL (Dinamis disembunyikan/ditampilkan) -->
+            <img id="question-image" class="hidden w-full max-h-72 object-contain rounded-xl mt-6 border border-[#d9e8f5] bg-[#f8fbff] p-2" src="" alt="Ilustrasi Soal">
+
+            <h2 id="question-heading" class="mt-6 mb-6 font-bold leading-snug" style="font-size:clamp(1.2rem,3vw,1.75rem)"></h2>        
+            
+            <div id="answer-list" class="grid sm:grid-cols-2 gap-3" role="group" aria-label="Pilihan jawaban">        
+              <button type="button" class="answer rounded-2xl p-4 min-h-[76px] font-medium"></button> 
+              <button type="button" class="answer rounded-2xl p-4 min-h-[76px] font-medium"></button> 
+              <button type="button" class="answer rounded-2xl p-4 min-h-[76px] font-medium"></button> 
+              <button type="button" class="answer rounded-2xl p-4 min-h-[76px] font-medium"></button>        
+            </div>        
+            <p id="next-note" class="hidden mt-6 text-[#1764ac] font-semibold text-center bg-[#e4f2ff] p-3 rounded-lg">Jawaban disimpan. Beralih ke soal berikutnya...</p>      
+          </div>     
+        </section>     
+        
+        <!-- RESULTS SCREEN -->
+        <section id="results-screen" aria-labelledby="results-title" class="surface rounded-[28px] p-6 sm:p-10 hidden">      
+          <span data-template-id="result-eyebrow" class="canva-tag inline-block rounded-full bg-[#e4f2ff] px-4 py-2 text-[#13558f] font-semibold mb-4" style="background: rgb(228, 242, 255); color: rgb(19, 85, 143); font-weight: 600; font-style: normal; font-size: 16px;">KUIS SELESAI</span>      
+          <h2 id="results-title" data-template-id="results-title" class="canva-text font-bold mb-2" style="color: rgb(18, 52, 91); font-weight: 700; font-style: normal; font-size: 24px;">Hasil permainan</h2>      
+          <p id="result-message" class="font-semibold text-[#1764ac] mb-6" aria-live="polite"></p>      
+          <div class="rounded-2xl bg-[#f0f7fe] p-5 mb-6">        
+            <p><span class="font-semibold">Nama:</span> <span id="result-name"></span></p>        
+            <p><span class="font-semibold">NIM:</span> <span id="result-nim"></span></p>        
+            <p><span class="font-semibold">Kelas:</span> <span id="result-class"></span></p>      
+          </div>      
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-8">        
+            <div class="rounded-2xl bg-[#e5f2ff] p-4">        
+              <p>Skor</p><strong id="result-score" class="text-2xl"></strong>        
+            </div>        
+            <div class="rounded-2xl bg-[#e6f8ec] p-4">        
+              <p>Benar</p><strong id="result-correct" class="text-2xl"></strong>        
+            </div>        
+            <div class="rounded-2xl bg-[#fff0ee] p-4">        
+              <p>Salah</p><strong id="result-wrong" class="text-2xl"></strong>        
+            </div>        
+            <div class="rounded-2xl bg-[#fff5df] p-4">        
+              <p>Tidak dijawab</p><strong id="result-unanswered" class="text-2xl"></strong>        
+            </div>        
+            <div class="rounded-2xl bg-[#e5f2ff] p-4">        
+              <p>Persentase</p><strong id="result-percent" class="text-2xl"></strong>        
+            </div>      
+          </div>      
+          <div class="flex flex-wrap gap-3">        
+            <button id="review-button" data-template-id="review-button" type="button" aria-expanded="false" aria-controls="review-panel" class="canva-button action rounded-xl border-2 border-[#1764ac] bg-white px-6 py-3 font-semibold text-[#13558f]" style="background: rgb(255, 255, 255); color: rgb(19, 85, 143); font-weight: 600; font-style: normal; font-size: 16px;">Tinjau Hasil</button> 
+            <button id="restart-button" data-template-id="restart-button" type="button" class="canva-button action rounded-xl bg-[#1764ac] px-6 py-3 font-semibold text-white" style="background: rgb(23, 100, 172); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Main Lagi</button>      
+          </div>      
+          <div id="review-panel" class="hidden mt-8 border-t border-[#d9e8f5] pt-6">        
+            <h3 data-template-id="review-title" class="canva-text font-bold mb-4" style="color: rgb(18, 52, 91); font-weight: 700; font-style: normal; font-size: 19px;">Hasil per soal</h3>        
+            <ol id="review-list" class="space-y-3"></ol>      
+          </div>     
+        </section>    
+      </div>   
+    </main>   
+    <footer class="w-full px-4 pb-7 text-center">    
+      <p data-template-id="footer-credit" class="canva-text text-[#496580] leading-relaxed" style="color: rgb(73, 101, 128); font-weight: 400; font-style: normal; font-size: 16px;">© 2026 Dikembangkan Oleh Ir. Ahmad Janan Febrianto, S.T., M.Eng</p>   
+    </footer>  
+  </div>  
+  <script>
+    const questions = [
+      // BAGIAN 1: SPL & MATRIKS (1–12)
+      {q:"Pada sebuah persamaan linier seperti 5x + y = 3, apabila hasil akhir di ruas kanan bernilai persis 0, persamaan tersebut tetap sah disebut linier dengan sebutan khusus...", o:["Persamaan Identitas","Persamaan Homogen","Persamaan Non-Linier","Persamaan Skalar"], a:1, e:"Persamaan linier yang ruas kanannya sama dengan nol disebut persamaan homogen.", d:"Teori", t:45, p:10},
+      {q:"Jika dua garis pada Sistem Persamaan Linier (SPL) dua variabel membentang sejajar dan tidak pernah bersilangan, maka sistem tersebut disebut...", o:["Konsisten dengan satu solusi tunggal","Homogen dengan solusi nol","Tidak konsisten (tidak memiliki solusi sama sekali)","Berimpit dengan solusi tak terhingga"], a:2, e:"Garis sejajar tidak memiliki titik potong sehingga SPL tidak konsisten (0 solusi).", d:"Teori", t:45, p:10},
+      {q:"Dalam metode Operasi Baris Elementer (OBE), manakah dari tindakan berikut yang TIDAK termasuk tiga aturan mutlak yang dijamin tidak mengubah hasil akhir SPL?", o:["Menukar posisi dua baris","Mengalikan satu baris dengan angka tak nol","Menjumlahkan kelipatan satu baris ke baris lain","Menguadratkan seluruh elemen pada satu baris"], a:3, e:"Menguadratkan elemen baris akan merusak sifat linier dan mengubah solusi SPL.", d:"Teori", t:45, p:10},
+      {q:"Keunggulan utama bentuk Eselon Baris Tereduksi (RREF) dibandingkan bentuk Eselon Baris biasa (REF) saat menyelesaikan SPL menggunakan matriks adalah...", o:["Hanya menyisakan angka 1 tunggal di tiap kolom variabel sehingga solusi langsung terbaca tanpa substitusi mundur","Memungkinkan bentuk matriks akhir yang bervariasi","Tidak memerlukan penghapusan variabel x dan y","Mengubah garis lurus menjadi bidang lengkung"], a:0, e:"RREF langsung menampilkan nilai variabel tanpa perlu melakukan substitusi mundur.", d:"Teori", t:45, p:10},
+      {q:"Secara geometris di ruang tiga dimensi, apabila sebuah SPL memiliki tiga variabel (x, y, z), maka masing-masing persamaan direpresentasikan sebagai...", o:["Titik koordinat tunggal","Kurva parabola","Bidang-bidang tiga dimensi yang saling berpotongan","Vektor nol"], a:2, e:"Persamaan linier tiga variabel membentuk bidang datar di ruang 3D.", d:"Teori", t:45, p:10},
+      {q:"Isilah bagian rumpang: Kehadiran pangkat, akar, perkalian antar variabel, atau fungsi trigonometri secara otomatis akan menggugurkan sifat (________) pada suatu persamaan.", o:["Homogen","Linier","Konsisten","Augmented"], a:1, e:"Persamaan linier hanya memperbolehkan pangkat 1 serta penjumlahan/perkalian dengan konstanta.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Jalan pintas untuk merangkum angka pengali dasar (koefisien) beserta angka hasil SPL yang dipisahkan garis vertikal tegas disebut matriks (________).", o:["Determinan","Identitas","Augmented","Ortogonal"], a:2, e:"Matriks augmented menggabungkan matriks koefisien dan kolom konstanta hasil.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Apabila pada baris terbawah matriks RREF terdapat rentetan angka nol yang berujung pada angka 1 (berarti 0 = 1), maka sistem persamaan tersebut terbukti (________).", o:["Memiliki solusi tunggal","Memiliki solusi tak terhingga","Tak memiliki solusi","Berbentuk homogen"], a:2, e:"Pernyataan 0 = 1 adalah kontradiksi yang menandakan SPL tidak memiliki solusi.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Dalam eliminasi (________), operasi matriks diteruskan hingga menolkan angka-angka di atas maupun di bawah diagonal utama sehingga setiap kolom variabel hanya menyisakan angka pivot 1.", o:["Gauss-Jordan","Cramer","Substitusi Mundur","Pythagoras"], a:0, e:"Eliminasi Gauss-Jordan menghasilkan bentuk Eselon Baris Tereduksi (RREF).", d:"Rumpang", t:60, p:10},
+      {q:"[PERHITUNGAN] Diberikan SPL dua variabel berikut: x + y = 2 dan x - y = 0. Tentukan titik potong (solusi tunggal) di mana kedua garis tersebut saling bertabrakan!", o:["(0, 2)","(1, 1)","(2, 0)","(-1, 1)"], a:1, e:"Dari x - y = 0 didapat x = y. Substitusi ke x + y = 2 menghasilkan 2x = 2 → x = 1 dan y = 1.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Diberikan SPL dua variabel: 5x + y = 3 dan 2x - y = 4. Berapakah koordinat (x, y) tempat kedua garis tersebut berpotongan?", o:["(1, -2)","(2, -7)","(-1, 8)","(1, 2)"], a:0, e:"Jumlahkan kedua persamaan: 7x = 7 → x = 1. Substitusi: 5(1) + y = 3 → y = -2.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Sebuah SPL dengan 3 persamaan dan 3 variabel (x, y, z) diubah menjadi matriks augmented. Berapakah ukuran (ordo) matriks augmented tersebut?", o:["3 × 3","3 × 4","4 × 3","4 × 4"], a:1, e:"3 baris mewakili 3 persamaan, dan 4 kolom mewakili 3 variabel (x, y, z) ditambah 1 kolom konstanta hasil.", d:"Hitungan", t:120, p:20},
+
+      // BAGIAN 2: VEKTOR R2, R3, OPERASI & PROYEKSI (13–30)
+      {q:"Dalam visualisasi operasi aljabar vektor, melakukan pengurangan vektor a - b secara geometris sama artinya dengan memutar balik arah panah vektor b sebesar...", o:["45°","90°","180°","360°"], a:2, e:"Vektor -b memiliki panjang yang sama dengan b namun arahnya berlawanan 180°.", d:"Teori", t:45, p:10},
+      {q:"Jika hasil perhitungan Dot Product (hasil kali titik) antara dua vektor bernilai nol (0), maka hubungan geometris kedua garis vektor tersebut adalah...", o:["Saling sejajar searah","Berpotongan tegak lurus sempurna (ortogonal / sudut 90°)","Saling berimpit","Berlawanan arah (180°)"], a:1, e:"Karena cos(90°) = 0, dot product nol membuktikan kedua vektor saling tegak lurus (ortogonal).", d:"Teori", t:45, p:10},
+      {q:"Secara geometris, panjang (magnitudo) dari vektor baru yang dihasilkan oleh operasi Cross Product (hasil kali silang) dua vektor awal setara secara presisi dengan...", o:["Jumlah panjang kedua vektor","Luas segitiga siku-siku","Luas area jajar genjang yang dibentuk kedua vektor awal","Nilai kosinus sudut apit"], a:2, e:"||a × b|| = ||a|| ||b|| sin(θ), yang merupakan rumus luas jajar genjang.", d:"Teori", t:45, p:10},
+      {q:"Dalam aplikasi dunia teknik (seperti gaya pada baut baja), jika seorang insinyur ingin menghitung torsi putaran dengan arah sumbu putar 3D yang akurat, operasi vektor yang tepat digunakan adalah...", o:["Dot Product","Cross Product","Norma Vektor","Eliminasi Gauss"], a:1, e:"Torsi (τ = r × F) adalah besaran vektor yang ditentukan melalui perkalian silang.", d:"Teori", t:45, p:10},
+      {q:"Pada konsep Ruang Vektor Real, sebuah objek abstrak berupa kurva fungsi polinomial dapat sah disebut sebagai vektor apabila memenuhi 10 aksioma. Wujud elemen nol bagi fungsi polinomial adalah...", o:["Titik mati di koordinat (0,0)","Garis lurus vertikal di sumbu Y","Garis lurus mendatar di sumbu utama (y = 0)","Kurva parabola terbuka ke atas"], a:2, e:"Polinomial nol bernilai 0 untuk semua x sehingga grafiknya berimpit dengan sumbu X.", d:"Teori", t:45, p:10},
+      {q:"Menurut kaidah tangan kanan untuk menentukan arah Cross Product, ketika urutan perkalian dua vektor dibalik (misal dari a × b menjadi b × a), maka arah vektor hasilnya akan...", o:["Tetap sama persis","Berputar 90°","Membalik arah menjadi negatif","Menyusut menjadi nol"], a:2, e:"Cross product bersifat anti-komutatif: b × a = -(a × b).", d:"Teori", t:45, p:10},
+      {q:"Isilah bagian rumpang: Jika sebuah vektor kita bagi dengan nilai panjang (norma) miliknya sendiri, ukurannya akan menyusut menjadi tepat 1 namun kemiringannya tetap sama, yang disebut sebagai (________).", o:["Vektor Baris","Vektor Satuan","Vektor Nol","Vektor Skalar"], a:1, e:"Vektor satuan memiliki magnitudo/panjang tepat 1 dan hanya menunjukkan arah.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Saat menghitung determinan matriks 3 × 3 untuk Cross Product, komponen pada kolom tengah (sumbu Y) wajib diberi tambahan tanda (________) agar arah vektornya tidak terbalik.", o:["Plus (+)","Minus (-)","Kuadrat","Akar"], a:1, e:"Sesuai aturan kofaktor determinan matriks 3 × 3 (+, -, +), komponen j selalu dikali tanda negatif.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Dalam proyeksi ortogonal, sifat memotong tegak lurus sebesar 90° antara komponen vektor sisa dengan sumbu referensi disebut (________).", o:["Paralel","Sejajar","Ortogonal","Simetris"], a:2, e:"Ortogonal adalah istilah aljabar linier untuk kondisi tegak lurus sempurna (90°).", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Pada 10 aksioma ruang vektor, aturan pertama dan keenam menjamin bahwa penjumlahan atau perkalian skalar dua vektor hasilnya tidak akan pernah terlempar keluar dari (________) tersebut.", o:["Bidang datar","Ruang vektor","Sumbu X","Garis lurus"], a:1, e:"Sifat ini disebut ketertutupan (closure) terhadap penjumlahan dan perkalian skalar.", d:"Rumpang", t:60, p:10},
+      {q:"[PERHITUNGAN] Diketahui vektor A = (2, 3) dan vektor B = (4, -1). Berapakah hasil dari perkalian skalar 2A?", o:["(4, 3)","(2, 6)","(4, 6)","(8, -2)"], a:2, e:"Kalikan setiap komponen A dengan 2: 2 × (2, 3) = (4, 6).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Menggunakan vektor A = (2, 3) dan B = (4, -1), hitunglah hasil penjumlahan vektor A + B!", o:["(6, 2)","(-2, 4)","(6, 4)","(2, 2)"], a:0, e:"Jumlahkan komponen seletak: (2 + 4, 3 + (-1)) = (6, 2).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Menggunakan vektor A = (2, 3) dan B = (4, -1), hitunglah hasil pengurangan vektor A - B!", o:["(6, 2)","(-2, 4)","(2, -4)","(-2, 2)"], a:1, e:"Kurangkan komponen seletak: (2 - 4, 3 - (-1)) = (-2, 4).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Sebuah garis vektor ditarik dari titik asal (0, 0) menuju koordinat (3, 4). Dengan menggunakan rumus Pythagoras, berapakah nilai panjang (norma) vektor tersebut?", o:["3","4","5","7"], a:2, e:"||v|| = √(3² + 4²) = √(9 + 16) = √25 = 5.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Diberikan vektor A = (3, -1) dan vektor target B = (-2, 3). Berapakah hasil kali titik (Dot Product) antara A · B?", o:["-9","-3","3","9"], a:0, e:"A · B = (3)(-2) + (-1)(3) = -6 - 3 = -9.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Melanjutkan soal sebelumnya, berapakah kuadrat panjang (norma kuadrat) dari vektor target B = (-2, 3) yang digunakan sebagai pembagi dalam rumus proyeksi ortogonal?", o:["5","9","13","25"], a:2, e:"||B||² = (-2)² + 3² = 4 + 9 = 13.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Jika sebuah komponen gaya miring dipecah menjadi dua arah menggunakan proyeksi ortogonal, maka untuk mendapatkan komponen yang tegak lurus (ortogonal), operasi yang dilakukan adalah...", o:["Menjumlahkan vektor awal dengan vektor proyeksi","Mengurangi vektor awal dengan vektor proyeksi","Mengalikan silang vektor awal dengan skalar nol","Membagi vektor target dengan kuadrat normanya"], a:1, e:"Komponen ortogonal (w2) diperoleh dari u - proj_a(u).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Jika dua buah vektor di ruang 3D saling berimpitan membentuk sudut 0°, maka berapakah panjang vektor hasil kali silangnya (Cross Product)?", o:["0","1","Setara panjang vektor pertama","Tak terhingga"], a:0, e:"Karena sin(0°) = 0, luas jajar genjang yang dibentuk adalah 0 sehingga ||a × b|| = 0.", d:"Hitungan", t:120, p:20},
+
+      // BAGIAN TAMBAHAN: PENGEMBANGAN SPL & VEKTOR (31–50)
+      {q:"Pada persamaan linier 5x + y = 3, variabel x dan y hanya boleh berinteraksi melalui penjumlahan sederhana serta perkalian dengan konstanta. Tujuan dari aturan matematis yang kaku ini adalah untuk menjamin bahwa grafiknya akan selalu...", o:["Membentuk parabola terbuka","Membentuk garis lurus sempurna tanpa melengkung","Memiliki dua titik potong","Menuju titik tak terhingga"], a:1, e:"Aturan linieritas menjamin kemiringan konstan sehingga grafik selalu berupa garis lurus.", d:"Teori", t:45, p:10},
+      {q:"Mengapa sebuah Sistem Persamaan Linier (SPL) dua variabel MUSTAHIL memiliki tepat dua atau tiga solusi saja?", o:["Karena konstanta selalu bernilai nol","Karena bentuk garis lurus sangat kaku sehingga mustahil berbelok dan berpotongan kembali","Karena matriks tidak mendukung angka lebih dari satu","Karena variabel x dan y selalu sejajar"], a:1, e:"Dua garis lurus hanya bisa tidak berpotongan (0), berpotongan di 1 titik (1), atau berimpit (∞).", d:"Teori", t:45, p:10},
+      {q:"Dalam penyusunan matriks augmented dari sekumpulan persamaan linier, istilah untuk angka-angka murni pengali dasar yang tersisa setelah huruf variabel dan simbol operasi dihapus adalah...", o:["Konstanta akhir","Koefisien","Pivot","Skalar nol"], a:1, e:"Angka pengali di depan variabel disebut koefisien.", d:"Teori", t:45, p:10},
+      {q:"Perbedaan sifat hasil akhir antara bentuk Eselon Baris (REF) dan bentuk Eselon Baris Tereduksi (RREF) pada suatu matriks yang sama adalah...", o:["Wujud REF selalu tunggal, sedangkan RREF bisa bervariasi","Wujud REF bisa bervariasi, sedangkan RREF selalu tunggal","Keduanya selalu memiliki hasil yang sama persis dan tunggal","Keduanya tidak dapat digunakan untuk mendeteksi SPL tanpa solusi"], a:1, e:"RREF bersifat unik/tunggal untuk setiap matriks, sedangkan REF bisa berbeda tergantung langkah OBE.", d:"Teori", t:45, p:10},
+      {q:"Apabila sebuah kapal laut bergerak 10 km ke arah timur laut dan kita hanya mencatat angka '10 km' saja tanpa arah, besaran tersebut di dalam matematika disebut sebagai...", o:["Vektor kolom","Vektor baris","Nilai tunggal tanpa tujuan pasti (skalar)","Ruang dimensi tiga"], a:2, e:"Besaran yang hanya memiliki nilai/magnitudo tanpa arah disebut skalar.", d:"Teori", t:45, p:10},
+      {q:"Untuk memodelkan pergerakan sebuah kapal selam yang tidak hanya melaju pada bidang datar tetapi juga turun ke kedalaman laut, kita memperluas vektor dari ruang R² ke ruang R³ dengan cara...", o:["Menghapus salah satu angka koordinat","Menyisipkan satu angka baru ke dalam kurung vektor untuk mewakili dimensi ketiga","Mengalikan kedua angka awal dengan -1","Mengubah vektor kolom menjadi vektor baris"], a:1, e:"Ruang R³ membutuhkan 3 komponen koordinat (x, y, z).", d:"Teori", t:45, p:10},
+      {q:"Dalam konsep proyeksi ortogonal, jika kita sudah memiliki komponen bayangan (sejajar) dan komponen tegak lurus (ortogonal), maka penjumlahan dari kedua vektor komponen tersebut akan menghasilkan...", o:["Vektor nol","Vektor satuan standar","Vektor miring asli yang persis sama dengan awalnya","Skalar hasil kali titik"], a:2, e:"u = w1 + w2, yaitu penjumlahan kembali komponen sejajar dan tegak lurus ke vektor awal.", d:"Teori", t:45, p:10},
+      {q:"Dalam kehidupan nyata dan teknik mesin, ketika dua gaya mekanis bekerja dari sudut berbeda pada satu baut baja dan Anda ingin mengukur seberapa kuat kedua gaya saling mendukung untuk bergerak lurus, perhitungan yang tepat adalah...", o:["Cross Product","Dot Product","Determinan matriks 3 × 3","Operasi Baris Elementer"], a:1, e:"Dot product mengukur kontribusi searah (usaha/kerja) antar dua vektor gaya.", d:"Teori", t:45, p:10},
+      {q:"Selain panah geometri di ruang R² dan R³, manakah dari objek berikut yang juga sah beroperasi sebagai vektor dalam konsep Ruang Vektor Real selama memenuhi 10 aksioma?", o:["Hanya bilangan bulat positif","Susunan matriks, fungsi polinomial, hingga sinyal audio digital","Hanya grafik garis lurus yang melewati titik (0,0)","Persamaan non-linier trigonometri"], a:1, e:"Segala objek matematika yang memenuhi 10 aksioma ruang vektor sah disebut vektor.", d:"Teori", t:45, p:10},
+      {q:"Isilah bagian rumpang: Jika pada SPL dua variabel persamaan kedua ternyata hanyalah kelipatan dari persamaan pertama, kedua garis akan menumpuk sempurna sehingga menciptakan solusi yang jumlahnya (________).", o:["Nol","Satu","Dua","Tak terhingga"], a:3, e:"Dua garis yang berimpit bersentuhan di setiap titik sepanjang garis tersebut (solusi tak terhingga).", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Pada metode eliminasi Gauss menggunakan OBE, setelah membentuk pola anak tangga angka nol sehingga nilai variabel Z terungkap, langkah terakhir untuk menemukan nilai Y dan X disebut (________).", o:["Eliminasi lanjutan","Substitusi mundur","Perkalian silang","Proyeksi ortogonal"], a:1, e:"Substitusi mundur memasukkan nilai variabel terbawah ke baris di atasnya secara berurutan.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Ketika komponen-komponen angka suatu vektor disusun secara menurun ke bawah di dalam tanda kurung, notasi tersebut dikenal sebagai (________).", o:["Vektor baris","Vektor kolom","Vektor satuan","Matriks augmented"], a:1, e:"Susunan vertikal ke bawah disebut vektor kolom.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Operasi perkalian (________) pada vektor secara visual merupakan proses merentangkan, menyusutkan, atau membalik arah sebuah panah tanpa pernah mengubah jalur lintasan aslinya.", o:["Titik (dot)","Silang (cross)","Skalar","Matriks"], a:2, e:"Perkalian skalar hanya mengubah panjang (atau membalik 180° jika negatif) tanpa mengubah garis lintasan.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Pada penjumlahan dua vektor secara geometris, aturan praktisnya adalah menggeser (________) panah kedua tepat ke ujung panah pertama, lalu menarik garis lurus dari titik awal ke titik akhir.", o:["Ujung","Titik tengah","Pangkal","Arah tegak lurus"], a:2, e:"Metode segitiga/poligon menyambung pangkal vektor kedua ke ujung vektor pertama.", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Dalam mekanika Dot Product, nilai skalar yang dihasilkan setara secara geometris dengan perkalian panjang mutlak kedua vektor dikalikan nilai (________) sudut yang diapitnya.", o:["Sinus","Kosinus","Tangen","Sekan"], a:1, e:"Rumus geometris dot product adalah a · b = ||a|| ||b|| cos(θ).", d:"Rumpang", t:60, p:10},
+      {q:"Isilah bagian rumpang: Untuk menentukan arah vektor hasil kali silang dengan kaidah tangan kanan, keempat jari diluruskan searah vektor pertama lalu dikepalkan menuju vektor kedua, sehingga arah vektor hasilnya ditunjukkan oleh (________).", o:["Telapak tangan","Jari telunjuk","Ibu jari (jempol) yang terbuka","Pergelangan tangan"], a:2, e:"Ibu jari menunjukkan arah vektor tegak lurus hasil cross product.", d:"Rumpang", t:60, p:10},
+      {q:"[PERHITUNGAN] Diberikan SPL dua variabel: 2x + y = 5 dan 4x + 2y = 10. Berdasarkan bentuk visual dan kelipatan persamaannya, berapa banyak solusi yang dimiliki sistem ini?", o:["Tidak ada solusi (0)","Tepat satu solusi (1)","Tepat dua solusi (2)","Solusi tak terhingga (∞)"], a:3, e:"Persamaan kedua adalah tepat 2 kali persamaan pertama, sehingga kedua garis berimpit (∞ solusi).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Diketahui sebuah vektor v = (3, 4) dengan panjang (norma) bernilai 5. Tentukan vektor satuan (v̂) yang searah dengan vektor v!", o:["(1, 1)","(3/5, 4/5)","(5/3, 5/4)","(15, 20)"], a:1, e:"v̂ = v / ||v|| = (3, 4) / 5 = (3/5, 4/5).", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Diketahui dua buah titik ujung vektor, yaitu P = (1, 2) dan Q = (4, 6). Berapakah jarak pasti di antara kedua titik tersebut?", o:["3","4","5","7"], a:2, e:"d(P,Q) = √((4-1)² + (6-2)²) = √(3² + 4²) = √25 = 5.", d:"Hitungan", t:120, p:20},
+      {q:"[PERHITUNGAN] Diberikan vektor A = (3, -1) dan vektor target B = (-2, 3). Jika diketahui A · B = -9 dan ||B||² = 13, berapakah koordinat vektor proyeksi ortogonal A pada B?", o:["(18/13, -27/13)","(-18/13, 27/13)","(-27/13, 9/13)","(9/13, -13/9)"], a:0, e:"proj_B(A) = (-9 / 13) × (-2, 3) = (18/13, -27/13).", d:"Hitungan", t:120, p:20}
+    ];
+    
+    const $ = id => document.getElementById(id);
+    const screens = ["login-screen", "instructions-screen", "quiz-screen", "results-screen"];
+    const buttons = [...document.querySelectorAll(".answer")];
+    const letters = ["A", "B", "C", "D"];
+    const maxScore = questions.reduce((sum, q) => sum + q.p, 0);
+    let participant = null, index = 0, score = 0, answers = [], remaining = 0, ticker = null, advance = null, locked = false;
+    
+    function showScreen(id) {
+      screens.forEach(screen => $(screen).classList.toggle("hidden", screen !== id));
+      window.scrollTo({top: 0, behavior: "instant"});
+    }
+    
+    function clearClocks() {
+      clearInterval(ticker);
+      clearTimeout(advance);
+      ticker = null;
+      advance = null
+    }
+    
+    function renderTimer() {
+      $("time-value").textContent = remaining;
+      $("timer-box").classList.toggle("timer-warning", remaining <= 10 && remaining > 5);
+      $("timer-box").classList.toggle("timer-urgent", remaining <= 5);
+      $("timer-box").setAttribute("aria-label", `Sisa waktu ${remaining} detik`);
+    }
+    
+    function showQuestion() {
+      clearClocks();
+      locked = false;
+      const q = questions[index];
+      remaining = q.t;
+      $("question-progress").textContent = `Soal ${index + 1} dari ${questions.length}`;
+      $("difficulty-badge").textContent = `${q.d} · ${q.p} poin`;
+      $("question-heading").textContent = q.q;
+      $("answered-value").textContent = index; 
+      $("progress-fill").style.width = `${(index + 1) / questions.length * 100}%`;
+      $("progress-track").setAttribute("aria-valuenow", String(index + 1));
+      $("next-note").classList.add("hidden");
+      
+      // LOGIKA UNTUK MENAMPILKAN GAMBAR SOAL JIKA ADA
+      const qImg = $("question-image");
+      if (q.img) {
+        qImg.src = q.img;
+        qImg.classList.remove("hidden");
+      } else {
+        qImg.classList.add("hidden");
+        qImg.src = "";
+      }
+      
+      buttons.forEach((button, i) => {
+        button.textContent = `${letters[i]}. ${q.o[i]}`;
+        button.disabled = false;
+        button.className = "answer rounded-2xl p-4 min-h-[76px] font-medium";
+        button.setAttribute("aria-label", `Jawaban ${letters[i]}: ${q.o[i]}`);
+      });
+      
+      renderTimer();
+      
+      ticker = setInterval(() => {
+        remaining = Math.max(0, remaining - 1);
+        renderTimer();
+        if (remaining === 0) resolveAnswer(null);
+      }, 1000);
+    }
+    
+    function confetti() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const colors = ["#1764ac", "#16a34a", "#f4b942"];
+      for (let i = 0; i < 16; i++) {
+        const piece = document.createElement("span");
+        piece.className = "confetti-piece";
+        piece.style.left = `${35 + Math.random() * 30}%`;
+        piece.style.top = "36%";
+        piece.style.background = colors[i % colors.length];
+        piece.style.setProperty("--dx", `${(Math.random() - .5) * 300}px`);
+        document.body.append(piece);
+        setTimeout(() => piece.remove(), 1000);
+      }
+    }
+    
+    function resolveAnswer(choice) {
+      if (locked) return;
+      locked = true;
+      clearInterval(ticker);
+      ticker = null;
+      
+      answers.push(choice);
+      
+      buttons.forEach((button, i) => {
+        button.disabled = true;
+        if (i === choice) button.classList.add("selected");
+      });
+      
+      if (choice === null) {
+          $("next-note").textContent = "Waktu habis! Beralih ke soal berikutnya...";
+          $("next-note").className = "mt-6 text-[#991b1b] font-semibold text-center bg-[#fee2e2] p-3 rounded-lg";
+      } else {
+          $("next-note").textContent = "Jawaban disimpan. Beralih ke soal berikutnya...";
+          $("next-note").className = "mt-6 text-[#1764ac] font-semibold text-center bg-[#e4f2ff] p-3 rounded-lg";
+      }
+      $("next-note").classList.remove("hidden");
+      
+      advance = setTimeout(() => {
+        advance = null;
+        index++;
+        if (index === questions.length) showResults();
+        else showQuestion();
+      }, 1500); 
+    }
+    
+    function showResults() {
+      clearClocks();
+      
+      score = answers.reduce((sum, choice, i) => sum + (choice === questions[i].a ? questions[i].p : 0), 0);
+      const correct = answers.filter((choice, i) => choice === questions[i].a).length;
+      const unanswered = answers.filter(choice => choice === null).length;
+      const wrong = questions.length - correct - unanswered;
+      const percent = Math.round(score / maxScore * 100);
+      
+      if (percent >= 80) confetti();
+      
+      $("result-name").textContent = participant.name;
+      $("result-nim").textContent = participant.nim;
+      $("result-class").textContent = participant.className;
+      $("result-score").textContent = `${score}/${maxScore}`;
+      $("result-correct").textContent = correct;
+      $("result-wrong").textContent = wrong;
+      $("result-unanswered").textContent = unanswered;
+      $("result-percent").textContent = `${percent}%`;
+      $("result-message").textContent = percent >= 80 ? "Luar biasa! Penguasaan materi SPL, Matriks, dan Vektor Anda sangat baik!" : percent >= 50 ? "Bagus! Tinjau kembali langkah OBE dan perhitungan proyeksi vektor untuk nilai maksimal." : "Terima kasih telah berpartisipasi. Terus pelajari konsep SPL & Vektor!";
+      
+      // CATATAN: Ganti URL ini dengan Web App URL khusus Spreadsheet Aljabar Linier Anda
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbyxtcTD0xMbaDm48472mVhuIFH1Q6Caw68an42Q2axShmWt_rxN7p7YL2_MG3AE6WI/exec'; 
+      const formData = new FormData();
+      formData.append('nama', participant.name);
+      formData.append('nim', participant.nim);
+      formData.append('kelas', participant.className);
+      formData.append('skor', score);
+      formData.append('persentase', percent + '%');
+
+      fetch(scriptURL, { method: 'POST', body: formData })
+        .then(response => console.log('Data berhasil disimpan ke Spreadsheet!'))
+        .catch(error => console.error('Gagal mengirim data!', error.message));
+      
+      const list = $("review-list");
+      list.replaceChildren();
+      
+      questions.forEach((q, i) => {
+        const choice = answers[i];
+        const item = document.createElement("li");
+        item.className = "rounded-xl border border-[#d9e8f5] bg-[#f8fbff] p-4";
+        const heading = document.createElement("p");
+        heading.className = "font-semibold";
+        heading.textContent = `${i + 1}. ${q.q}`;
+        const detail = document.createElement("p");
+        detail.className = "mt-1 text-[#496580]";
+        detail.textContent = `${choice === null ? "Tidak terjawab" : choice === q.a ? "Benar" : "Salah"} · Jawabanmu: ${choice === null ? "—" : letters[choice] + ". " + q.o[choice]} · Kunci: ${letters[q.a]}. ${q.o[q.a]}`;
+        
+        const expl = document.createElement("p");
+        expl.className = "mt-2 text-sm text-[#1764ac] bg-[#eaf4ff] p-2 rounded";
+        expl.innerHTML = `<strong>Penjelasan:</strong> ${q.e}`;
+        
+        item.append(heading, detail, expl);
+        list.append(item);
+      });
+      
+      $("review-panel").classList.add("hidden");
+      $("review-button").setAttribute("aria-expanded", "false");
+      showScreen("results-screen");
+    }
+    
+    $("identity-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = $("participant-name").value.trim();
+      const nim = $("participant-nim").value.trim();
+      const className = $("participant-class").value;
+      
+      if (!name || !/^[0-9]+$/.test(nim) || !["Kelas A", "Kelas B"].includes(className)) {
+        $("form-error").classList.remove("hidden");
+        (!name ? $("participant-name") : !/^[0-9]+$/.test(nim) ? $("participant-nim") : $("participant-class")).focus();
+        return;
+      }
+      
+      $("form-error").classList.add("hidden");
+      participant = {name, nim, className};
+      $("instructions-participant").textContent = `${name} · ${className}`;
+      $("quiz-participant").textContent = `${name} · ${className}`;
+      showScreen("instructions-screen");
+    });
+    
+    $("play-button").addEventListener("click", () => {
+      index = 0; score = 0; answers = [];
+      showScreen("quiz-screen");
+      showQuestion();
+    });
+    
+    buttons.forEach((button, i) => button.addEventListener("click", () => resolveAnswer(i)));
+    
+    $("review-button").addEventListener("click", () => {
+      const opened = $("review-panel").classList.toggle("hidden") === false;
+      $("review-button").setAttribute("aria-expanded", String(opened));
+    });
+    
+    $("restart-button").addEventListener("click", () => {
+      clearClocks();
+      document.querySelectorAll(".confetti-piece").forEach(piece => piece.remove());
+      participant = null; index = 0; score = 0; answers = []; remaining = 0; locked = false;
+      $("identity-form").reset();
+      $("form-error").classList.add("hidden");
+      $("review-list").replaceChildren();
+      showScreen("login-screen");
+      $("participant-name").focus();
+    });
+  </script> 
+</body>
+</html>
